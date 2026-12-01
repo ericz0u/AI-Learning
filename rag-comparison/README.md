@@ -13,7 +13,7 @@ At 357 cards (~92k tokens), stuffing everything in the prompt was the most accur
 
 
 
-| Method |
+| Method | |
 | --- | --- |
 | Vector RAG | One embedding per card (`BAAI/bge-small-en-v1.5`, local), top-10 cosine similarity |
 | GraphRAG | Knowledge graph of cards, series, traits, colors, levels, keywords, triggers and card-to-card references (climax combos etc.). The LLM extracts the question's entities, and the cards connected to them become the context |
