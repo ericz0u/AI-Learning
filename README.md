@@ -1,5 +1,5 @@
 # Testing dump
-Random things I experimented with through summer 2024. Mostly testing out ideas for my main projects (Weiss Judge, Weiss Translate, Weiss Player): LangChain, BERT fine-tuning, CNNs, etc.
+Random things I experiment with
 
 ## Projects
 
