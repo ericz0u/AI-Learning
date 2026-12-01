@@ -1,8 +1,6 @@
-# Testing dump
-Random things I experiment with
 
 ## Log
-Older notes, kept here for reference. Each project folder has the notes relevant to it.
+
 
 ### 12/1/2026
 Back at it testing making a LLM agent play weiss schwarz. I compared normal rag, pageindex, decision model based rag and also a brute force approach of putting everything in the prompt. The surprising thing for me was that just shoving the data for ~350 different cards into the prompt was both cheap and accurate. This kind of blew away my expectations of how it works with large context windows. I think for the project it might actually be viable to just have the agent's entire deck in the prompt, since it would only be ~20 different cards.  
