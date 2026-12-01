@@ -7,7 +7,9 @@
 - I went into this expecting plain RAG to be bad at least in singleshot because it can't answer any any general questions, like if I ask "which level 3 cards have over 9000 power and a green climax combo" just similarity search doesn't cut it at all 
 
 - **Retrieval that uses the data's structure works.** GraphRAG, tree navigation and the router all scored about 0.9. They fail in different places: GraphRAG is cheap and fast but depends on extracting the right entities; tree navigation is most thorough but uses the most tokens and time; the router is cheapest of the three when it picks the right filter.
-At 357 cards (~92k tokens), stuffing everything in the prompt was the most accurate and, with prompt caching, cheap. Retrieval starts to matter when the card pool is bigger than that, or for cost and latency per question.
+
+
+- As a goof I did brute force of stuffing every single card into the prompt as well, and that worked well. The caveat is that there is no way this works with any larger of a test set
   
 - **Q08 (cards that search the deck for a 《Fleet Girl》) was hard for everyone.** It needs careful reading of every Kancolle ability and telling "search your deck" from "look at the top 4 cards".
 
