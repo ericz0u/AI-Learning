@@ -9,6 +9,7 @@ Random things I experiment with
 | [`weiss-translate/`](weiss-translate/) | OCR on Japanese card images (Tesseract, Google Cloud Vision) piped into the `EricZ0u/WeissTranslate` model |
 | [`ai-autofocus/`](ai-autofocus/) | Estimating subject distance from bird species size + bounding box, as a starting point for camera autofocus |
 | [`transformers-basics/`](transformers-basics/) | Hugging Face basics: pipelines/tokenizers and fine-tuning DistilBERT on IMDB |
+| [`rag-comparison/`](rag-comparison/) | Vector RAG vs. GraphRAG vs. vectorless tree-search RAG vs. decision-based RAG on Weiss Schwarz card data |
 | [`terraform-aws/`](terraform-aws/) | First Terraform config, provisioning a single EC2 instance |
 
 ## Log

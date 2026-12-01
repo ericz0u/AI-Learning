@@ -1,0 +1,8 @@
+anthropic>=2.15
+fastembed
+networkx
+numpy
+pandas
+matplotlib
+pydantic
+jupyter

@@ -1,0 +1,13 @@
+id,kind,vector,graph,tree (vectorless),decision,long context
+Q01,lookup,correct,correct,correct,correct,correct
+Q02,relation,incorrect,correct,correct,correct,correct
+Q03,reverse-relation,partial,correct,correct,correct,correct
+Q04,multi-hop,incorrect,correct,correct,correct,correct
+Q05,count,incorrect,correct,correct,correct,correct
+Q06,superlative,partial,correct,correct,correct,correct
+Q07,count,incorrect,correct,correct,correct,correct
+Q08,semantic,incorrect,partial,incorrect,partial,partial
+Q09,filter,incorrect,correct,correct,correct,correct
+Q10,keyword,incorrect,correct,correct,correct,correct
+Q11,global,incorrect,partial,correct,partial,correct
+Q12,negative,correct,correct,correct,correct,correct

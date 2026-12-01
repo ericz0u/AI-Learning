@@ -1,0 +1,6 @@
+method,accuracy,correct,partial,incorrect,avg_seconds,avg_calls,avg_input_tokens,avg_cache_read_tokens,avg_output_tokens,avg_cards
+vector,0.25,2,2,8,2.55,1.0,2271.0,0.0,479.75,10.0
+graph,0.92,10,2,0,4.55,2.0,11859.0,0.0,717.5,41.58
+tree (vectorless),0.92,11,0,1,11.02,5.17,30418.92,0.0,1816.17,37.08
+decision,0.92,10,2,0,8.19,2.83,6507.5,0.0,1041.58,25.08
+long context,0.96,11,1,0,5.44,1.0,37.0,92057.0,1222.92,357.0
