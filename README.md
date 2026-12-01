@@ -21,4 +21,4 @@ Followed a two hour video guide for terraform. A lot less intimidating than I th
 
 Read a little about RT-DETR getting added to huggingface, might want to try that for my bird tracking thing.
 ### 6/29/2024
-Started an AI autofocus experiment. See [`ai-autofocus/`](ai-autofocus/).
+Started an AI autofocus experiment that uses detection to see bird species and uses their size to estimate distance.
