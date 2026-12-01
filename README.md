@@ -1,19 +1,11 @@
 # Testing dump
 Random things I experiment with
 
-## Projects
-
-| Folder | What's in it |
-| --- | --- |
-| [`weiss-player/`](weiss-player/) | RAG / LLM question answering over the "How to Play Weiss" rules docs (LangChain, OpenAI, Llama via DeepInfra) |
-| [`weiss-translate/`](weiss-translate/) | OCR on Japanese card images (Tesseract, Google Cloud Vision) piped into the `EricZ0u/WeissTranslate` model |
-| [`ai-autofocus/`](ai-autofocus/) | Estimating subject distance from bird species size + bounding box, as a starting point for camera autofocus |
-| [`transformers-basics/`](transformers-basics/) | Hugging Face basics: pipelines/tokenizers and fine-tuning DistilBERT on IMDB |
-| [`rag-comparison/`](rag-comparison/) | Vector RAG vs. GraphRAG vs. vectorless tree-search RAG vs. decision-based RAG on Weiss Schwarz card data |
-| [`terraform-aws/`](terraform-aws/) | First Terraform config, provisioning a single EC2 instance |
-
 ## Log
 Older notes, kept here for reference. Each project folder has the notes relevant to it.
+
+### 12/1/2026
+Back at it testing making a LLM agent play weiss schwarz. I compared normal rag, pageindex, decision model based rag and also a brute force approach of putting everything in the prompt. The surprising thing for me was that just shoving the data for ~350 different cards into the prompt was both cheap and accurate. This kind of blew away my expectations of how it works with large context windows. I think for the project it might actually be viable to just have the agent's entire deck in the prompt, since it would only be ~20 different cards.  
 
 ### 7/03/2024
 Did some more stuff with terraform, and then played around with some real time object detection models. I compared RT-DETR and a generic DETR model from huggingface. Running locally on my mac both were pretty slow, but the RT-DETR model did seem to be slightly faster. Next time I'll use python to time them and try running them on some hosted instances, would probably make it a lot faster.
