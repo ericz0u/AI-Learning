@@ -9,7 +9,7 @@
 - **Retrieval that uses the data's structure works.** GraphRAG, tree navigation and the router all scored about 0.9. They fail in different places: GraphRAG is cheap and fast but depends on extracting the right entities; tree navigation is most thorough but uses the most tokens and time; the router is cheapest of the three when it picks the right filter.
 
 
-- As a goof I did brute force of stuffing every single card into the prompt as well, and that worked well. The caveat is that there is no way this works with any larger of a test set. **This is a good takeaway though for making an agent to play the game, I can stuff all ~20 or so cards of the deck into the prompt and it will work**
+- As a goof I did brute force of stuffing every single card into the prompt as well, and that worked well. The caveat is that there is no way this works with any larger of a test set. **This is a good takeaway though for making an agent to play the game, I can stuff all ~20 or so cards of the deck into the prompt and it will work? **
   
 - **Q08 (cards that search the deck for a 《Fleet Girl》) was hard for everyone.** It needs careful reading of every Kancolle ability and telling "search your deck" from "look at the top 4 cards".
 
