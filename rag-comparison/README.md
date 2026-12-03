@@ -1,6 +1,5 @@
 # Comparing RAG methods
-`rag_comparison.ipynb` compares four retrieval-augmented generation approaches on the same card pool and the same questions, all using Claude (`claude-opus-5-5`) as the LLM:
-
+`rag_comparison.ipynb` compares four retrieval-augmented generation approaches on the same card pool and the same questions, all using Claude Sonnet as the llm
 
 **Takeaways**
 
