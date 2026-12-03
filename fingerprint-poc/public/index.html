@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Fingerprint POC</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <h1>Fingerprint Smart Signals POC</h1>
+    <p class="muted">Each page load identifies this browser, sends the <code>event_id</code> to the server, and the
+      server fetches the Smart Signals with the secret key. Try reloading in incognito, with DevTools open, on a VPN,
+      or with <code>npm run bot-test</code>.</p>
+
+    <section>
+      <h2>This visit</h2>
+      <p id="status" data-state="loading">Identifying…</p>
+      <table id="signals" hidden>
+        <tbody></tbody>
+      </table>
+    </section>
+
+    <section>
+      <h2>Mock sign-up</h2>
+      <p class="muted">The server decides allow / verify / block from the signals of a fresh event.</p>
+      <form id="signup">
+        <input type="email" name="email" placeholder="you@example.com" required>
+        <button type="submit">Sign up</button>
+      </form>
+      <p id="signup-result" hidden></p>
+    </section>
+
+    <details>
+      <summary>Raw Server API event</summary>
+      <pre id="raw">(not loaded)</pre>
+    </details>
+  </main>
+  <script type="module" src="app.js"></script>
+</body>
+</html>
