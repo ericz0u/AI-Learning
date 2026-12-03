@@ -1,6 +1,8 @@
 
 ## Log
 
+### 12/3/2026
+I wanted to look at ways to limit/block AI agents from accessing sites since that seems to be a big issue right now with agents/bots running around scraping websites or maliciously increasing costs. I looked into fingerprint and did a simple POC of it to learn
 
 ### 12/1/2026
 Back at it testing making a LLM agent play weiss schwarz. I compared normal rag, pageindex, decision model based rag and also a brute force approach of putting everything in the prompt. The surprising thing for me was that just shoving the data for ~350 different cards into the prompt was both cheap and accurate. This kind of blew away my expectations of how it works with large context windows. I think for the project it might actually be viable to just have the agent's entire deck in the prompt, since it would only be ~20 different cards.  
