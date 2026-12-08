@@ -2,7 +2,7 @@
 ## Log
 
 ### 12/7/2026
-I've been seeing a lot of talk about using folder structures instead of making agents, and it seems very promising. My impression is that its kind a less technical version of graphs, I like that you could just send the folder structure to someone not familiar with agents and they can read it 
+I've been seeing a lot of talk about using folder structures instead of making a bunch of individual agents, and it seems very promising. My impression is that its kind a less powerful, less technical version of graphs. I like that you could just send the folder structure to someone not familiar with agents and they can read it 
 
 ### 12/3/2026
 I wanted to look at ways to limit/block AI agents from accessing sites since that seems to be a big issue right now with agents/bots running around scraping websites or maliciously increasing costs. I looked into fingerprint and did a simple POC of it to learn
