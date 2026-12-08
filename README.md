@@ -2,7 +2,7 @@
 ## Log
 
 ### 12/7/2026
-I've been watching some videos/reading some blogs about folder structure over agents, and it seems very promising. It seems a lot more transparent and modifiable than agents for a lot of tasks. Working on a POC
+I've been seeing a lot of talk about using folder structures instead of making agents, and it seems very promising. It seems a lot more transparent and modifiable than agents for a lot of tasks. Working on a POC
 
 ### 12/3/2026
 I wanted to look at ways to limit/block AI agents from accessing sites since that seems to be a big issue right now with agents/bots running around scraping websites or maliciously increasing costs. I looked into fingerprint and did a simple POC of it to learn
