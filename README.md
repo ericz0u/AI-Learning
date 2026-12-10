@@ -1,6 +1,9 @@
 
 ## Log
 
+### 12/9/2026
+Did more learning on different ways to do agents. Graphs/Loops/context folders. Working on context folder still at the moment, but I'm not really sure how to test the performance. 
+
 ### 12/7/2026
 I've been seeing a lot of talk about using folder structures instead of making a bunch of individual agents, and it seems very promising. My impression is that its kind a less powerful, less technical version of graphs. I like that you could just send the folder structure to someone not familiar with agents and they can read it. Working on a POC in my weiss player project
 
